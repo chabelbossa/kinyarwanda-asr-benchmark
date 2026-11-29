@@ -1,0 +1,174 @@
+{
+  "inputs": {
+    "machine": {
+      "model": "Mac15,7",
+      "cpu": "Apple M3 Pro",
+      "logical_cpus": "12",
+      "performance_cores": "6",
+      "efficiency_cores": "6",
+      "memory_bytes": "19327352832",
+      "architecture": "arm64",
+      "macos": "27.2.1",
+      "macos_build": "26B131",
+      "python": "3.12.13"
+    },
+    "checkpoint": {
+      "repo_id": "DigitalUmuganda/whisper_small_kinyarwanda",
+      "revision": "e29a6667dc1dad18ae9c2177492cd0022c6e5ad5"
+    },
+    "dataset": {
+      "repo_id": "Bateesa/rw-tts-dataset",
+      "revision": "94c2d411a30a01e84addae6def3e067b3d26d113",
+      "split": "train"
+    },
+    "manifest_sha256": "35dd4cefa69eb18d2dc6ad427df71ad6fa9559a1ed627ca73d2e246124c53578",
+    "audio_duration_s": 302.8755
+  },
+  "distinct_clips": 50,
+  "rounds": [
+    {
+      "run": "2026-11-29-m3-pro",
+      "round": 1,
+      "order": [
+        1,
+        4
+      ],
+      "matched": 50,
+      "expected": 50,
+      "median_latency_change_s": -0.503297917501186,
+      "by_threads": {
+        "1": {
+          "p90_latency_s": 1.6069703505942017,
+          "peak_rss_bytes": 1895563264,
+          "wer": 0.09595959595959595,
+          "cer": 0.018852459016393444,
+          "clip_rtf": 0.236396327741771
+        },
+        "4": {
+          "p90_latency_s": 1.078882082405471,
+          "peak_rss_bytes": 1896185856,
+          "wer": 0.09595959595959595,
+          "cer": 0.018852459016393444,
+          "clip_rtf": 0.1518110994881694
+        }
+      },
+      "four_faster": 50,
+      "raw_transcript_changes": 0,
+      "normalized_transcript_changes": 0
+    },
+    {
+      "run": "2026-11-29-m3-pro",
+      "round": 2,
+      "order": [
+        4,
+        1
+      ],
+      "matched": 50,
+      "expected": 50,
+      "median_latency_change_s": -0.4388888544999645,
+      "by_threads": {
+        "1": {
+          "p90_latency_s": 1.537319700003718,
+          "peak_rss_bytes": 1895350272,
+          "wer": 0.09595959595959595,
+          "cer": 0.018852459016393444,
+          "clip_rtf": 0.22885425131456366
+        },
+        "4": {
+          "p90_latency_s": 1.094141233906703,
+          "peak_rss_bytes": 1896218624,
+          "wer": 0.09595959595959595,
+          "cer": 0.018852459016393444,
+          "clip_rtf": 0.15749732286699933
+        }
+      },
+      "four_faster": 50,
+      "raw_transcript_changes": 0,
+      "normalized_transcript_changes": 0
+    },
+    {
+      "run": "2026-11-29-m3-pro-repeat",
+      "round": 1,
+      "order": [
+        4,
+        1
+      ],
+      "matched": 50,
+      "expected": 50,
+      "median_latency_change_s": -0.47411116649527685,
+      "by_threads": {
+        "1": {
+          "p90_latency_s": 1.6133218034992751,
+          "peak_rss_bytes": 1896202240,
+          "wer": 0.09595959595959595,
+          "cer": 0.018852459016393444,
+          "clip_rtf": 0.2413055155269884
+        },
+        "4": {
+          "p90_latency_s": 1.1590741173036805,
+          "peak_rss_bytes": 1875705856,
+          "wer": 0.09595959595959595,
+          "cer": 0.018852459016393444,
+          "clip_rtf": 0.16603797817255145
+        }
+      },
+      "four_faster": 49,
+      "raw_transcript_changes": 0,
+      "normalized_transcript_changes": 0
+    },
+    {
+      "run": "2026-11-29-m3-pro-repeat",
+      "round": 2,
+      "order": [
+        1,
+        4
+      ],
+      "matched": 50,
+      "expected": 50,
+      "median_latency_change_s": -0.44590952049111365,
+      "by_threads": {
+        "1": {
+          "p90_latency_s": 1.5949005917005707,
+          "peak_rss_bytes": 1895710720,
+          "wer": 0.09595959595959595,
+          "cer": 0.018852459016393444,
+          "clip_rtf": 0.2365651608366083
+        },
+        "4": {
+          "p90_latency_s": 1.1407626496999002,
+          "peak_rss_bytes": 1896890368,
+          "wer": 0.09595959595959595,
+          "cer": 0.018852459016393444,
+          "clip_rtf": 0.16342407700852893
+        }
+      },
+      "four_faster": 50,
+      "raw_transcript_changes": 0,
+      "normalized_transcript_changes": 0
+    }
+  ],
+  "overall": {
+    "matched": 200,
+    "expected": 200,
+    "median_latency_change_s": -0.4656030832484248,
+    "by_threads": {
+      "1": {
+        "p90_latency_s": 1.6042365586923553,
+        "peak_rss_bytes": 1896202240,
+        "wer": 0.09595959595959595,
+        "cer": 0.018852459016393444,
+        "clip_rtf": 0.23578031385498285
+      },
+      "4": {
+        "p90_latency_s": 1.130485267599579,
+        "peak_rss_bytes": 1896890368,
+        "wer": 0.09595959595959595,
+        "cer": 0.018852459016393444,
+        "clip_rtf": 0.1596926193840623
+      }
+    },
+    "four_faster": 199,
+    "raw_transcript_changes": 0,
+    "normalized_transcript_changes": 0
+  }
+}

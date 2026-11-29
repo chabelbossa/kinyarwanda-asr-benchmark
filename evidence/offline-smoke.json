@@ -1,0 +1,13 @@
+{
+  "observed_utc": "2026-11-29T22:18:20.226672+00:00",
+  "clip_id": "bateesa-train-0-1171",
+  "mode": "fresh worker, one clip, no warm-up",
+  "audio_duration_s": 4.333375,
+  "threads_reported": 4,
+  "interop_threads_reported": 1,
+  "network_probe_error": "EPERM",
+  "successful_clips": 1,
+  "failed_clips": 0,
+  "transcript_present": true,
+  "ended_with_eos": true
+}

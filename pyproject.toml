@@ -1,0 +1,15 @@
+[project]
+name = "kinyarwanda-asr-benchmark"
+version = "0.1.0"
+requires-python = "==3.12.13"
+dependencies = [
+    "huggingface-hub==0.36.0",
+    "numpy==2.2.6",
+    "pyarrow==20.0.0",
+    "torch==2.8.0",
+    "transformers==4.57.3",
+]
+
+[tool.uv]
+package = false
+environments = ["sys_platform == 'darwin' and platform_machine == 'arm64'"]

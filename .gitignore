@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+work/
+.DS_Store
+data/
+results/
+*.wav
+*.parquet
+*.safetensors
+*.bin
